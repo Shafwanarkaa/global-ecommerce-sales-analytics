@@ -49,8 +49,8 @@ An end-to-end data analysis project processing **51,257 e-commerce transaction r
 
 ```text
 ├── Excel_Analysis_Shafwan.xlsx                          # Cleaned dataset & Excel summary sheets
-├── primeor_clean_csv.csv                                # Clean CSV dataset for SQL / BI ingestion
 ├── SQL_Queries_Shafwan.sql                              # MySQL queries for business analysis tasks
 ├── SQL_Analysis_Results.pdf                             # Query outputs and verification results
+├── Power BI Dashboard - Shafwan Arka Putra.pdf          # Power BI report file
 ├── Power BI Dashboard - Shafwan Arka Putra.pbix         # Interactive Power BI report file
 └── Final Business Insights Report - Shafwan Arka Putra.pdf # Executive summary & recommendations
