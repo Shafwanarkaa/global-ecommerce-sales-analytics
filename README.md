@@ -1,6 +1,6 @@
 # Global E-Commerce Sales & Profitability Analytics
 
-An end-to-end data analysis project processing **51,257 e-commerce transaction records** (25,026 unique orders across 2011–2014) covering data preparation in Microsoft Excel, relational querying in MySQL, interactive dashboarding in Power BI, and an executive business insights report.
+An end-to-end data analysis project processing **51,257 e-commerce transaction records** (25,027 unique orders across 2011–2014) covering data preparation in Microsoft Excel, relational querying in MySQL, interactive dashboarding in Power BI, and an executive business insights report.
 
 ---
 
@@ -17,7 +17,7 @@ An end-to-end data analysis project processing **51,257 e-commerce transaction r
 | :--- | :--- |
 | **Total Sales** | **$12,632,373** ($12.63M) |
 | **Total Profit** | **$1,467,498** ($1.47M / ~11.62% profit margin) |
-| **Total Unique Orders** | **25,026 orders** (51,257 line items) |
+| **Total Unique Orders** | **25,027 orders** (51,257 line items) |
 | **Average Discount** | **14.29%** |
 | **Top Region & Market** | **Central** ($2.82M) & **APAC** (28.35% / $3.58M) |
 | **Lowest Region & Market** | **Canada** ($66.3K) & **Africa** ($783.3K) |
